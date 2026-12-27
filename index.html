@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>تذكرة: سجل أفلامك ومسلسلاتك</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f6;--card:#fff;--ink:#1d2340;--mut:#656b85;--acc:#b0246b;--gold:#f2b632}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#171a2e;--card:#232844;--ink:#eef0fa;--mut:#a3a9c6;--acc:#ff6fae}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.7 "Cairo",Tahoma,sans-serif;padding:env(safe-area-inset-top) 14px 90px}
+main{max-width:600px;margin:auto}
+h1,h2,h3{margin:14px 0 8px;font-weight:700}
+input,select,textarea,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid #8886;border-radius:10px;padding:9px 12px;width:100%}
+button{cursor:pointer;width:auto;font-weight:500}
+.on,.main{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.t{display:flex;gap:12px;background:var(--card);border-radius:14px;padding:10px;margin:10px 0;cursor:pointer;border-inline-start:6px dashed var(--gold)}
+.t img,.ph{width:62px;height:93px;object-fit:cover;border-radius:6px;background:#8883;flex:none}
+small{color:var(--mut)}
+nav{position:fixed;inset:auto 0 0;display:flex;background:var(--card);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+nav button{flex:1;border:0}
+progress{width:100%;accent-color:var(--acc)}
+label{display:block;margin-top:10px}
+body{background:radial-gradient(120% 50% at 80% 0,color-mix(in srgb,var(--acc) 22%,transparent),transparent) fixed,var(--bg)}
+h1{font-size:28px}
+.hero{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;background:linear-gradient(135deg,#4b2a85,#b0246b);color:#fff;border-radius:22px;padding:16px 6px;margin:8px 0 14px}
+.hero b{display:block;font-size:26px;color:#ffd978}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:10px 0}
+.chips button{white-space:nowrap;border-radius:30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px;margin-top:12px}
+.g{cursor:pointer;min-width:0}
+.g img,.g .ph{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:14px;display:block;box-shadow:0 8px 18px #0004;margin-bottom:6px}
+.g b{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{inset:auto 10px 10px;max-width:600px;margin:auto;border-radius:22px;box-shadow:0 8px 30px #0005}
+nav button{border-radius:16px;font-size:13px;padding:9px 4px}
+input,select,textarea,button{border-radius:14px}
+.t img{width:90px;height:135px}
+:root{color-scheme:dark;--bg:#120f24;--card:#211c3d;--ink:#f5f2ff;--mut:#aaa3c8;--acc:#ff5c8a;--gold:#ffc857}
+h1{font-weight:900;font-size:30px}h3{font-size:18px;margin-top:22px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip .g{flex:0 0 128px;scroll-snap-align:start}
+.banner{position:relative;height:250px;border-radius:26px;overflow:hidden;cursor:pointer;background:var(--card) center/cover;display:flex;align-items:flex-end;padding:18px;color:#fff;box-shadow:0 14px 34px #0008}
+.banner::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,#0d0a1cee)}
+.banner div{position:relative}.banner b{display:block;font-size:24px;font-weight:900;line-height:1.4}
+.banner span{color:var(--gold)}
+nav{background:color-mix(in srgb,var(--card) 85%,transparent);backdrop-filter:blur(14px)}
+nav button{background:none;color:var(--mut);font-size:11px;line-height:1.5}
+nav button i{display:block;font-style:normal;font-size:19px}
+.main,.chips .on{background:linear-gradient(135deg,#ff5c8a,#8b5cf6);color:#fff;border:0}
+nav .on{background:#ff5c8a33;color:#fff;border:0}
+.stars{display:flex;justify-content:space-between}.stars button{flex:1;padding:4px 0;border:0;background:none;font-size:25px;color:#8886}.stars .lit{color:var(--gold)}
+:root{color-scheme:light;--bg:#faf6f1;--card:#fff;--ink:#43342a;--mut:#8a776a;--acc:#8b5e3c;--gold:#d99a2b}
+.hero{background:linear-gradient(135deg,#efe2d3,#f6ede3);color:var(--ink)}.hero b{color:var(--acc)}
+.main,.chips .on{background:var(--acc);color:#fff}
+nav .on{background:#efe2d3;color:#6f4426}
+.g img,.g .ph,.banner,nav{box-shadow:0 6px 18px #43342a22}
+.p{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:16px;padding:8px;margin:8px 0}
+.p img,.p .av{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#efe2d3;flex:none}
+.p div{flex:1;min-width:0}.p select{width:auto}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{alert('تعذّر الحفظ في المتصفح')}};
+let lib=load('lib',{}),key=load('key',''),goal=load('goal',50),tab='home',pool={},filter='الكل',results=[],cur=null;
+const ST=['أرغب في مشاهدته','أشاهده حالياً','شاهدته','توقفت عنه'];
+let sort='new',mine='';
+const tile=(x,id)=>`<div class="g" data-open="${id}">${poster(x)}<b>${esc(x.title)}</b><small>${x.rating?'⭐ '+esc(x.rating):esc(x.year)}</small></div>`;
+function drawLib(){
+  const l=Object.entries(lib).reverse().filter(([,x])=>(filter=='الكل'||x.status==filter)&&x.title.toLowerCase().includes(mine.toLowerCase()));
+  if(sort=='rate')l.sort((a,b)=>(+b[1].rating||0)-(+a[1].rating||0));
+  if(sort=='name')l.sort((a,b)=>a[1].title.localeCompare(b[1].title,'ar'));
+  $('grid').innerHTML=l.map(([id,x])=>tile(x,id)).join('');
+  $('empty').textContent=l.length?'':'لا توجد أعمال هنا بعد. أضف من صفحة البحث.';
+}
+const OLD={'عاوز أشوفه':ST[0],'بتفرج عليه':ST[1],'خلصته':ST[2],'وقفته':ST[3]};
+Object.values(lib).forEach(x=>x.status=OLD[x.status]||x.status);
+const persist=()=>save('lib',lib);
+
+async function api(path,params={}){
+  const u=new URL('https://api.themoviedb.org/3/'+path),h={};
+  u.search=new URLSearchParams({language:'ar',...params});
+  if(key.length>40)h.Authorization='Bearer '+key;else u.searchParams.set('api_key',key);
+  const r=await fetch(u,{headers:h});
+  if(!r.ok)throw r.status;
+  return r.json();
+}
+const poster=x=>x.poster?`<img src="https://image.tmdb.org/t/p/w185${esc(x.poster)}" alt="">`:'<div class="ph"></div>';
+const card=(x,id)=>`<div class="t" data-open="${id}">${poster(x)}<div><b>${esc(x.title)}</b><br><small>${x.type=='tv'?'مسلسل':'فيلم'} ${esc(x.year)} ${x.status?'، '+x.status:''}</small>${x.rating?`<br>⭐ ${x.rating}/10`:''}</div></div>`;
+
+function render(){
+  $('nav').innerHTML=[['home','الرئيسية','🏠'],['search','بحث','🔍'],['lib','مكتبتي','🎞️'],['stats','إحصائياتي','📊'],['set','الإعدادات','⚙️']].map(([k,n,i])=>`<button data-tab="${k}" class="${tab==k?'on':''}"><i>${i}</i>${n}</button>`).join('');
+  const a=$('app'),all=Object.entries(lib);
+  if(cur)return detail();
+  if(tab=='home')home();
+  if(tab=='lib'){
+    const n=st=>all.filter(([,x])=>x.status==st).length;
+    a.innerHTML=`<h1>تذكرة 🎟️</h1><div class="hero"><div><b>${n('شاهدته')}</b>شاهدته</div><div><b>${n('أشاهده حالياً')}</b>أشاهده</div><div><b>${n('أرغب في مشاهدته')}</b>في الانتظار</div></div><div class="chips">${['الكل',...ST].map(s=>`<button data-filter="${s}" class="${filter==s?'on':''}">${s}</button>`).join('')}</div><div class="row" style="flex-wrap:nowrap"><input id="mine" type="search" placeholder="ابحث في مكتبتك" value="${esc(mine)}"><select id="sort" style="width:auto"><option value="new">الأحدث</option><option value="rate">التقييم</option><option value="name">الاسم</option></select></div><div class="grid" id="grid"></div><p id="empty"></p>`;
+    $('sort').value=sort;
+    $('sort').onchange=e=>{sort=e.target.value;drawLib()};
+    $('mine').oninput=e=>{mine=e.target.value;drawLib()};
+    drawLib();
+  }
+  if(tab=='search'){
+    last='';
+    a.innerHTML=`<h2>ابحث عن فيلم أو مسلسل</h2><input id="q" type="search" placeholder="اكتب الاسم بأي لغة"><div id="res"></div>`;
+    results.length?show():trending();
+    let timer;
+    $('q').oninput=e=>{clearTimeout(timer);timer=setTimeout(()=>search(e.target.value.trim()),400)};
+  }
+  if(tab=='stats'){
+    const done=all.filter(([,x])=>x.status=='شاهدته'),year=String(new Date().getFullYear());
+    const now=done.filter(([,x])=>(x.end||'').startsWith(year)).length;
+    const eps=all.reduce((s,[,x])=>s+(+x.seen||0),0);
+    a.innerHTML=`<h2>هدف ${year}</h2><p>أنهيت ${now} من ${goal}</p><progress max="${goal}" value="${now}"></progress><label>تعديل الهدف<input id="goal" type="number" min="1" value="${goal}"></label><h2>الإجمالي</h2><p>أفلام شاهدتهاا: ${done.filter(([,x])=>x.type=='movie').length}<br>مسلسلات شاهدتهاا: ${done.filter(([,x])=>x.type=='tv').length}<br>حلقات شاهدتها: ${eps}</p>`;
+    $('goal').onchange=e=>{goal=Math.max(1,+e.target.value||1);save('goal',goal);render()};
+  }
+  if(tab=='set'){
+    a.innerHTML=`<h2>مفتاح البحث (TMDB)</h2><input id="key" type="password" value="${esc(key)}"><p><small>أنشئ حساباً مجانياً في themoviedb.org، ثم انسخ المفتاح من الإعدادات (API) والصقه هنا.</small></p><h2>نسخة احتياطية</h2><div class="row"><button id="exp">تنزيل النسخة</button></div><label>استعادة نسخة<input id="imp" type="file" accept=".json"></label><p><small>البيانات من TMDB، والتطبيق غير معتمد أو مدعوم منها.</small></p>`;
+    $('key').onchange=e=>{key=e.target.value.trim();save('key',key)};
+    $('exp').onclick=()=>{const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify(lib)]));l.download='tazkara-backup.json';l.click()};
+    $('imp').onchange=async e=>{try{Object.assign(lib,JSON.parse(await e.target.files[0].text()));persist();alert('تمت الاستعادة')}catch{alert('الملف غير صالح')}};
+  }
+}
+function show(msg){
+  if($('res'))$('res').innerHTML=msg?`<p>${msg}</p>`:`<div class="grid">${results.map(x=>tile(lib[x.id]||x,x.id)).join('')}</div>`;
+}
+let last='';
+async function search(q){
+  last=q;
+  if(!q){results=[];return trending()}
+  if(!key)return show('أضف مفتاح البحث من الإعدادات أولاً.');
+  show('جارٍ البحث…');
+  try{
+    const d=await api('search/multi',{query:q});
+    if(q!=last)return;
+    results=map(d);
+    show(results.length?'':'لا توجد نتائج. جرّب الاسم الأصلي.');
+  }catch(s){show(s==401?'المفتاح غير صحيح، راجعه في الإعدادات.':'تعذّر البحث، تحقق من اتصال الإنترنت.')}
+}
+const map=(d,t)=>d.results.map(r=>({media_type:t,...r})).filter(r=>r.media_type!='person').map(r=>pool[r.media_type+r.id]=({backdrop:r.backdrop_path,id:r.media_type+r.id,tmdb:r.id,type:r.media_type,title:r.title||r.name,year:(r.release_date||r.first_air_date||'').slice(0,4),poster:r.poster_path,about:r.overview}));
+const ROWS=[['الأكثر رواجاً','trending/all/week'],['أفلام عربي','discover/movie',{with_original_language:'ar'},'movie'],['مسلسلات عربي','discover/tv',{with_original_language:'ar'},'tv'],['مسلسلات تركي','discover/tv',{with_original_language:'tr'},'tv'],['مسلسلات كوري','discover/tv',{with_original_language:'ko'},'tv'],['أفلام هندي','discover/movie',{with_original_language:'hi'},'movie']];
+function home(){
+  const a=$('app');
+  if(!key){a.innerHTML='<h1>تذكرة 🎟️</h1><div class="banner"><div><b>كل أفلامك ومسلسلاتك في مكان واحد</b><span>أضف مفتاح البحث لتظهر الملصقات</span></div></div><p><button class="main" data-tab="set">أضف المفتاح</button></p>';return}
+  a.innerHTML='<h1>تذكرة 🎟️</h1><div id="top"></div>'+ROWS.map((r,i)=>`<h3>${r[0]}</h3><div class="strip" id="r${i}">جارٍ التحميل…</div>`).join('');
+  ROWS.forEach(async([,path,p,t],i)=>{
+    const el=$('r'+i);
+    try{
+      const l=map(await api(path,p),t);
+      el.innerHTML=l.map(x=>tile(lib[x.id]||x,x.id)).join('');
+      const b=l.find(x=>x.backdrop);
+      if(!i&&b&&el.isConnected)$('top').innerHTML=`<div class="banner" data-open="${b.id}" style="background-image:url(https://image.tmdb.org/t/p/w780${esc(b.backdrop)})"><div><b>${esc(b.title)}</b><span>الأكثر رواجاً هذا الأسبوع</span></div></div>`;
+    }catch{el.textContent='تعذّر التحميل، تحقق من المفتاح والإنترنت.'}
+  });
+}
+async function trending(){
+  if(!key)return show('أضف مفتاح البحث من الإعدادات أولاً.');
+  try{
+    const d=await api('trending/all/week');
+    if(last||tab!='search'||cur)return;
+    results=map(d);show();
+    $('res').insertAdjacentHTML('afterbegin','<h3>الأكثر رواجاً هذا الأسبوع</h3>');
+  }catch{show('تعذّر التحميل، تحقق من المفتاح والإنترنت.')}
+}
+async function open_(id){
+  cur=lib[id]?{...lib[id],id}:{...pool[id]};
+  render();scrollTo(0,0);
+  if(!key||cur.people)return;
+  try{
+    const tv=cur.type=='tv',part=tv?'aggregate_credits':'credits';
+    const d=await api(cur.type+'/'+cur.tmdb,{append_to_response:part});
+    if(cur?.id!=id)return;
+    const c=d[part]||{},person=(p,role)=>({id:p.id,name:p.name,photo:p.profile_path,role});
+    const dirs=tv?(d.created_by||[]).map(p=>person(p,'صانع العمل')):(c.crew||[]).filter(p=>p.job=='Director').map(p=>person(p,'المخرج'));
+    const cast=(c.cast||[]).slice(0,8).map(p=>person(p,'ممثل'));
+    read();
+    cur.people=[...dirs,...cast];
+    if(tv)cur.total=d.number_of_episodes;
+    if(lib[id]){lib[id].people=cur.people;lib[id].total=cur.total;persist()}
+    detail();
+  }catch{}
+}
+const read=()=>document.querySelectorAll('[data-f]').forEach(el=>cur[el.dataset.f]=el.value);
+const store=()=>{cur.status=cur.status||ST[2];const{id,...v}=cur;lib[id]=v;persist()};
+const stars=(k,name)=>`<label>${name}: <b>${cur[k]?esc(cur[k])+' من 10':'لم تقيّم بعد'}</b></label><input type="hidden" data-f="${k}" value="${esc(cur[k])}"><div class="stars">${[1,2,3,4,5,6,7,8,9,10].map(i=>`<button data-star="${i}" data-k="${k}" aria-label="${i} من 10" class="${i<=cur[k]?'lit':''}">★</button>`).join('')}</div>`;
+const people=()=>(cur.people||[]).map(p=>`<div class="p">${p.photo?`<img src="https://image.tmdb.org/t/p/w185${esc(p.photo)}" alt="">`:'<span class="av"></span>'}<div><b>${esc(p.name)}</b><br><small>${p.role}</small></div><select data-p="${p.id}" aria-label="تقييم ${esc(p.name)}"><option value="">قيّم</option>${[10,9,8,7,6,5,4,3,2,1].map(i=>`<option value="${i}" ${cur.ratings?.[p.id]==i?'selected':''}>★ ${i}</option>`).join('')}</select></div>`).join('');
+function detail(){
+  const x=cur,f=(k,n,t,extra='')=>`<label>${n}<input data-f="${k}" type="${t}" value="${esc(x[k])}" ${extra}></label>`;
+  $('app').innerHTML=`<div class="row"><button id="back">رجوع</button></div>${card(x,x.id)}${x.backdrop?`<div class="banner" style="background-image:url(https://image.tmdb.org/t/p/w780${esc(x.backdrop)})"></div>`:''}<p>${esc(x.about)||'لا يوجد وصف بالعربية لهذا العمل.'}</p>
+  <label>الحالة<select data-f="status"><option value="">ليس في المكتبة</option>${ST.map(s=>`<option ${x.status==s?'selected':''}>${s}</option>`).join('')}</select></label>
+  ${x.type=='tv'?f('seen',`الحلقات التي شاهدتها${x.total?' من '+x.total:''}`,'number','min="0"')+`<div class="row"><button id="plus">+ حلقة</button></div>${x.total?`<progress max="${x.total}" value="${+x.seen||0}"></progress>`:''}`:''}
+  ${stars('rating','تقييمك للعمل')}${stars('acting','تقييم التمثيل')}${stars('directing','تقييم الإخراج')}${cur.people?.length?'<h3>فريق العمل</h3>'+people():''}${f('start','تاريخ البدء','date')}${f('end','تاريخ الانتهاء','date')}
+  <label>ملاحظاتك<textarea data-f="notes" rows="3">${esc(x.notes)}</textarea></label>
+  <label>اقتباسات ومشاهد أعجبتك<textarea data-f="quotes" rows="3">${esc(x.quotes)}</textarea></label>
+  <div class="row"><button class="main" id="ok">حفظ</button>${lib[x.id]?'<button id="del">حذف من المكتبة</button>':''}</div>`;
+  $('app').oninput=()=>{if(cur)read()};
+  document.querySelectorAll('[data-star]').forEach(el=>el.onclick=()=>{read();cur[el.dataset.k]=el.dataset.star;store();detail()});
+  document.querySelectorAll('[data-p]').forEach(el=>el.onchange=()=>{read();cur.ratings={...cur.ratings,[el.dataset.p]:el.value};store()});
+  $('back').onclick=()=>{cur=null;render()};
+  if($('plus'))$('plus').onclick=()=>{read();cur.seen=(+cur.seen||0)+1;if(!cur.status||cur.status==ST[0])cur.status=ST[1];detail()};
+  $('ok').onclick=()=>{read();cur.status=cur.status||ST[0];if(cur.status=='شاهدته'&&!cur.end)cur.end=new Date().toLocaleDateString('en-CA');const{id,...v}=cur;lib[id]=v;persist();cur=null;render()};
+  if($('del'))$('del').onclick=()=>{if(confirm('هل تريد حذفه؟')){delete lib[x.id];persist();cur=null;render()}};
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-tab],[data-filter],[data-open]');
+  if(!b)return;
+  const d=b.dataset;
+  if(d.tab){tab=d.tab;cur=null;render()}
+  else if(d.filter){filter=d.filter;render()}
+  else if(!cur)open_(d.open);
+});
+render();
+</script>
+</body>
+</html>
