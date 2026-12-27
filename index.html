@@ -188,11 +188,4 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('[data-tab],[data-filter],[data-open]');
   if(!b)return;
   const d=b.dataset;
-  if(d.tab){tab=d.tab;cur=null;render()}
-  else if(d.filter){filter=d.filter;render()}
-  else if(!cur)open_(d.open);
-});
-render();
-</script>
-</body>
-</html>
+  if(d.tab){tab=d.tab;cur=null;ren
